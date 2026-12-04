@@ -31,7 +31,7 @@ export const Home = () => {
             mode ? "md: text-white" : "md: text-black"
           }`}
         >
-          I am Louise,
+          I am Marie Louise NYIRANEZA,
         </h2>
         <div>
           {" "}
