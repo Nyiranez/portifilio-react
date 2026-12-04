@@ -50,14 +50,14 @@ export const Home = () => {
               mode ? "md: text-white" : "md: text-black"
             }`}
           >
-            I break down complex user experinece problems to
+            I break down complex user experience problems to
           </p>
           <p
             className={`md:text-2xl opacity:0  md:font-bold ${
               mode ? "md: text-white" : "md: text-black"
             }`}
           >
-            create integritiy focussed solutions that connect
+            create integrity focussed solutions that connect
           </p>
           <p
             className={`md:text-2xl opacity:0  md:font-bold ${
